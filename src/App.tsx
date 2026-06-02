@@ -558,11 +558,11 @@ function App() {
 
       <main id="top" className="relative z-10">
         <section className="mx-auto grid min-h-[78vh] max-w-[1200px] items-center gap-12 px-6 pb-16 pt-32 lg:grid-cols-[1fr_auto] lg:px-12">
-          <div className="reveal max-w-3xl">
+          <div className="reveal order-2 max-w-3xl lg:order-1">
             <p className="font-mono text-sm font-medium uppercase tracking-[0.24em] text-metro-orange">
               &gt; PORTFOLIO // INTRODUCTION
             </p>
-            <h1 className="mt-7 max-w-2xl font-display text-[clamp(2.45rem,5.6vw,4.35rem)] font-bold uppercase leading-[1.04] tracking-[-0.055em] text-metro-blue">
+            <h1 className="mt-7 max-w-2xl font-display text-[clamp(1.9rem,4.2vw,3.3rem)] font-bold uppercase leading-[1.04] tracking-[-0.055em] text-metro-blue">
               Software Engineer Focused on Applied AI.
             </h1>
             <p className="mt-7 max-w-[680px] font-sans text-xl font-light leading-9 text-text-muted">
@@ -579,7 +579,7 @@ function App() {
               <span className="translate-x-0 text-xl transition-transform duration-300 group-hover:translate-x-2">-&gt;</span>
             </a>
           </div>
-          <div className="reveal hero-visual lg:justify-self-end">
+          <div className="reveal order-1 hero-visual lg:order-2 lg:justify-self-end">
             <ProfilePhoto />
           </div>
         </section>
@@ -590,7 +590,7 @@ function App() {
               <p className="font-mono text-xs font-medium uppercase tracking-[0.24em] text-metro-orange">
                 01 // PROJECTS
               </p>
-              <h2 className="mt-4 font-display text-[clamp(2.4rem,5vw,3.2rem)] font-bold uppercase leading-none tracking-[-0.05em] text-metro-blue">
+              <h2 className="mt-4 font-display text-[clamp(2.05rem,4.4vw,2.85rem)] font-bold uppercase leading-none tracking-[-0.05em] text-metro-blue">
                 Work I Have Built
               </h2>
             </div>
@@ -649,7 +649,7 @@ function App() {
               <p className="font-mono text-xs font-medium uppercase tracking-[0.24em] text-metro-orange">
                 02 // HONORS
               </p>
-              <h2 className="mt-4 font-display text-[clamp(2.2rem,5vw,3.15rem)] font-bold uppercase leading-none tracking-[-0.05em] text-metro-blue">
+              <h2 className="mt-4 font-display text-[clamp(2rem,4.3vw,2.75rem)] font-bold uppercase leading-none tracking-[-0.05em] text-metro-blue">
                 Honors
               </h2>
               <p className="mt-6 max-w-md font-sans text-base leading-8 text-text-muted">
@@ -666,7 +666,7 @@ function App() {
 
         <section id="contact" className="mx-auto flex max-w-[1200px] flex-col items-center border-t border-metro-muted-blue/20 px-6 py-32 text-center lg:px-12">
           <p className="font-mono text-xs font-medium uppercase tracking-[0.24em] text-metro-orange">03 // CONTACT</p>
-          <h2 className="mt-5 font-display text-[clamp(2.5rem,6vw,3.5rem)] font-bold uppercase leading-none tracking-[-0.055em] text-metro-blue">
+          <h2 className="mt-5 font-display text-[clamp(2.15rem,5.2vw,3rem)] font-bold uppercase leading-none tracking-[-0.055em] text-metro-blue">
             Open to Collaboration.
           </h2>
           <p className="mt-6 max-w-2xl font-mono text-sm leading-7 text-metro-sage">
